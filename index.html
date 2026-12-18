@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mô hình Thầy cô áo xanh – Đại sứ số nhí – Gia đình số | TH Cây Gáo B</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      background-color: #f0f6ff;
+      color: #0f172a;
+      font-size: 18px;
+    }
+    .tab-active {
+      background-color: #0b4f9c;
+      color: #ffffff;
+      box-shadow: 0 6px 16px rgba(11, 79, 156, 0.28);
+    }
+    .stamp-done {
+      background-color: #ecfdf5 !important;
+      border-color: #10b981 !important;
+    }
+    .stamp-badge {
+      transition: all 0.25s ease;
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-16">
+
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-blue-900 via-blue-800 to-sky-700 text-white py-6 px-4 shadow-lg">
+    <div class="max-w-4xl mx-auto text-center">
+      <div class="inline-block bg-yellow-400 text-blue-950 font-extrabold text-xs sm:text-sm px-4 py-1 rounded-full mb-2">
+        MÔ HÌNH HẠT NHÂN • CHI ĐOÀN TRƯỜNG TIỂU HỌC CÂY GÁO B
+      </div>
+      <h1 class="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">
+        🌱 Thầy cô áo xanh – Đại sứ số nhí – Gia đình số
+      </h1>
+      <p class="mt-2 text-blue-100 text-base md:text-xl font-medium">
+        Phong trào “1 Học sinh – 1 Đại sứ nhí” đồng hành cùng “Hộ chiếu Công dân số”
+      </p>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4 mt-6 space-y-6">
+
+    <!-- Thanh điều hướng 3 mục -->
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 bg-white p-2 rounded-2xl shadow-md">
+      <button type="button" id="btnTabModel" onclick="switchTab('model')"
+        class="tab-active py-3.5 px-3 rounded-xl font-extrabold text-base md:text-lg transition">
+        🔗 Mô hình 3 mắt xích
+      </button>
+      <button type="button" id="btnTabPassport" onclick="switchTab('passport')"
+        class="py-3.5 px-3 rounded-xl font-extrabold text-base md:text-lg text-slate-800 hover:bg-blue-50 transition">
+        🛂 Hộ chiếu Công dân số
+      </button>
+      <button type="button" id="btnTabGuide" onclick="switchTab('guide')"
+        class="py-3.5 px-3 rounded-xl font-extrabold text-base md:text-lg text-slate-800 hover:bg-blue-50 transition">
+        🎯 Bí kíp Đại sứ nhí
+      </button>
+    </div>
+
+    <!-- MỤC 1: MÔ HÌNH 3 MẮT XÍCH -->
+    <section id="sectionModel" class="space-y-5">
+      <div class="bg-white rounded-3xl p-5 md:p-7 shadow-lg border-2 border-blue-200 space-y-5">
+        <div class="flex items-start justify-between gap-3">
+          <h2 class="text-xl md:text-2xl font-extrabold text-blue-900">
+            🔗 Cách vận hành mô hình hạt nhân
+          </h2>
+          <button type="button" onclick="speakSection('model')"
+            class="shrink-0 bg-blue-700 hover:bg-blue-800 text-white font-bold px-3.5 py-2 rounded-xl text-sm shadow">
+            🔊 Nghe đọc
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="bg-sky-50 border-2 border-sky-200 rounded-2xl p-5 space-y-2">
+            <div class="text-3xl">👨‍🏫</div>
+            <div class="font-extrabold text-sky-900 text-xl">1. Thầy cô áo xanh</div>
+            <p class="text-slate-700 text-base">Đội hình đoàn viên giáo viên Chi đoàn Trường TH Cây Gáo B tập huấn kỹ năng số và phòng chống lừa đảo cho học sinh ngay trên lớp, bằng ngôn ngữ dễ hiểu, trực quan.</p>
+          </div>
+
+          <div class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-5 space-y-2">
+            <div class="text-3xl">🧒</div>
+            <div class="font-extrabold text-amber-900 text-xl">2. Đại sứ số nhí</div>
+            <p class="text-slate-700 text-base">Mỗi em học sinh trở thành một <strong>Đại sứ số nhí</strong> trong chính ngôi nhà mình: mang thẻ nhiệm vụ về nhà, kiên nhẫn hướng dẫn từng thao tác cho ông bà, cha mẹ.</p>
+          </div>
+
+          <div class="bg-emerald-50 border-2 border-emerald-300 rounded-2xl p-5 space-y-2">
+            <div class="text-3xl">👨‍👩‍👧‍👦</div>
+            <div class="font-extrabold text-emerald-900 text-xl">3. Gia đình số</div>
+            <p class="text-slate-700 text-base">Ông bà, cha mẹ thực hành thành thạo các chuyên đề trên <strong>Hộ chiếu Công dân số</strong>, giúp cả gia đình giao dịch an toàn, tự tin trước công nghệ.</p>
+          </div>
+        </div>
+
+        <div class="bg-blue-50 border-l-4 border-blue-700 p-4 rounded-r-2xl">
+          <div class="font-extrabold text-blue-900 text-lg">💡 Ý nghĩa lan tỏa</div>
+          <p class="text-slate-800 text-base mt-1">
+            Thay vì đợi bà con tự tìm đến lớp học, mô hình đưa kiến thức số <strong>đi thẳng vào từng bữa cơm, từng gia đình</strong> thông qua sự gắn kết yêu thương giữa con cháu với ông bà, cha mẹ.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MỤC 2: HỘ CHIẾU CÔNG DÂN SỐ (TƯƠNG TÁC TÍCH DẤU) -->
+    <section id="sectionPassport" class="hidden space-y-5">
+      <div class="bg-white rounded-3xl p-5 md:p-7 shadow-lg border-2 border-emerald-300 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h2 class="text-xl md:text-2xl font-extrabold text-emerald-900">
+              🛂 Hộ chiếu Công dân số Gia đình
+            </h2>
+            <p class="text-slate-600 text-sm md:text-base mt-1">
+              Em hãy cùng ông bà/ba mẹ hoàn thành và bấm tích dấu từng chuyên đề nhé!
+            </p>
+          </div>
+          <button type="button" onclick="speakSection('passport')"
+            class="shrink-0 bg-emerald-700 hover:bg-emerald-800 text-white font-bold px-3.5 py-2 rounded-xl text-sm shadow">
+            🔊 Nghe đọc
+          </button>
+        </div>
+
+        <!-- Thông tin gia đình -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 bg-emerald-50 p-4 rounded-2xl border border-emerald-200">
+          <div>
+            <label class="block text-sm font-bold text-emerald-900 mb-1">Tên Đại sứ số nhí (Học sinh)</label>
+            <input type="text" id="studentName" placeholder="Ví dụ: Nguyễn Minh Anh"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-emerald-300 focus:outline-none focus:ring-2 focus:ring-emerald-500 text-base" />
+          </div>
+          <div>
+            <label class="block text-sm font-bold text-emerald-900 mb-1">Lớp</label>
+            <input type="text" id="studentClass" placeholder="Ví dụ: Lớp 4.4"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-emerald-300 focus:outline-none focus:ring-2 focus:ring-emerald-500 text-base" />
+          </div>
+        </div>
+
+        <!-- Thanh tiến độ -->
+        <div class="space-y-2">
+          <div class="flex justify-between font-extrabold text-base text-blue-900">
+            <span>Tiến độ đóng dấu Hộ chiếu:</span>
+            <span id="progressText">0 / 5 chuyên đề</span>
+          </div>
+          <div class="w-full bg-slate-200 rounded-full h-4 overflow-hidden">
+            <div id="progressBar" class="bg-emerald-600 h-4 rounded-full transition-all duration-300" style="width: 0%;"></div>
+          </div>
+        </div>
+
+        <!-- 5 chuyên đề đóng dấu -->
+        <div class="space-y-3" id="stampList">
+          <label class="stamp-badge flex items-start gap-3.5 bg-slate-50 p-4 rounded-2xl border-2 border-slate-200 cursor-pointer">
+            <input type="checkbox" class="w-6 h-6 mt-1 accent-emerald-600" onchange="updatePassport(this)" />
+            <div class="flex-1">
+              <div class="font-extrabold text-lg text-slate-900">Chuyên đề 1: Cài đặt &amp; sử dụng VNeID</div>
+              <p class="text-slate-600 text-sm md:text-base">Giúp ông bà/ba mẹ mở ứng dụng VNeID và xem thông tin CCCD, thẻ BHYT.</p>
+            </div>
+          </label>
+
+          <label class="stamp-badge flex items-start gap-3.5 bg-slate-50 p-4 rounded-2xl border-2 border-slate-200 cursor-pointer">
+            <input type="checkbox" class="w-6 h-6 mt-1 accent-emerald-600" onchange="updatePassport(this)" />
+            <div class="flex-1">
+              <div class="font-extrabold text-lg text-slate-900">Chuyên đề 2: Đóng học phí &amp; chuyển khoản an toàn</div>
+              <p class="text-slate-600 text-sm md:text-base">Thực hành kiểm tra kỹ tên, số tiền và tập đóng thử trên Sandbox không trừ tiền thật.</p>
+            </div>
+          </label>
+
+          <label class="stamp-badge flex items-start gap-3.5 bg-slate-50 p-4 rounded-2xl border-2 border-slate-200 cursor-pointer">
+            <input type="checkbox" class="w-6 h-6 mt-1 accent-emerald-600" onchange="updatePassport(this)" />
+            <div class="flex-1">
+              <div class="font-extrabold text-lg text-slate-900">Chuyên đề 3: Nhận diện &amp; né bẫy lừa đảo</div>
+              <p class="text-slate-600 text-sm md:text-base">Nhắc cả nhà quy tắc “Không bấm link lạ – Không đọc OTP – Gọi lại kiểm chứng”.</p>
+            </div>
+          </label>
+
+          <label class="stamp-badge flex items-start gap-3.5 bg-slate-50 p-4 rounded-2xl border-2 border-slate-200 cursor-pointer">
+            <input type="checkbox" class="w-6 h-6 mt-1 accent-emerald-600" onchange="updatePassport(this)" />
+            <div class="flex-1">
+              <div class="font-extrabold text-lg text-slate-900">Chuyên đề 4: Điện thoại dễ dùng cho ông bà</div>
+              <p class="text-slate-600 text-sm md:text-base">Chỉnh cỡ chữ to dễ đọc, bật Wi-Fi, gọi video Zalo và chặn số điện thoại lạ.</p>
+            </div>
+          </label>
+
+          <label class="stamp-badge flex items-start gap-3.5 bg-slate-50 p-4 rounded-2xl border-2 border-slate-200 cursor-pointer">
+            <input type="checkbox" class="w-6 h-6 mt-1 accent-emerald-600" onchange="updatePassport(this)" />
+            <div class="flex-1">
+              <div class="font-extrabold text-lg text-slate-900">Chuyên đề 5: Nộp Dịch vụ công &amp; Đặt lịch khám bệnh</div>
+              <p class="text-slate-600 text-sm md:text-base">Cùng ba mẹ xem video hướng dẫn 1 phút và thực hành các bước cơ bản.</p>
+            </div>
+          </label>
+        </div>
+
+        <!-- Huy hiệu chúc mừng khi đủ 5/5 -->
+        <div id="congratsBox" class="hidden bg-gradient-to-r from-amber-400 to-yellow-300 text-blue-950 rounded-2xl p-5 text-center shadow-md border-2 border-amber-500">
+          <div class="text-3xl">🏆🎉</div>
+          <div class="font-extrabold text-xl md:text-2xl mt-1">CHÚC MỪNG “GIA ĐÌNH SỐ TIÊU BIỂU”!</div>
+          <p id="congratsText" class="text-base font-semibold mt-1">
+            Em đã hoàn thành xuất sắc 5/5 chuyên đề cùng ông bà, cha mẹ trên Hộ chiếu Công dân số!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MỤC 3: BÍ KÍP ĐẠI SỨ NHÍ -->
+    <section id="sectionGuide" class="hidden space-y-5">
+      <div class="bg-white rounded-3xl p-5 md:p-7 shadow-lg border-2 border-amber-300 space-y-4">
+        <div class="flex items-start justify-between gap-3">
+          <h2 class="text-xl md:text-2xl font-extrabold text-amber-900">
+            🎯 3 bí kíp vàng dành cho “Đại sứ số nhí”
+          </h2>
+          <button type="button" onclick="speakSection('guide')"
+            class="shrink-0 bg-amber-600 hover:bg-amber-700 text-white font-bold px-3.5 py-2 rounded-xl text-sm shadow">
+            🔊 Nghe đọc
+          </button>
+        </div>
+
+        <div class="space-y-3.5">
+          <div class="bg-amber-50 border border-amber-200 rounded-2xl p-4">
+            <div class="font-extrabold text-amber-900 text-lg">1. Nói chậm – chỉ từng nút bấm</div>
+            <p class="text-slate-700 text-base mt-1">Khi hướng dẫn ông bà, em hãy nói nhẹ nhàng, rõ ràng và để ông bà tự tay bấm thử 2–3 lần cho quen nhé.</p>
+          </div>
+          <div class="bg-sky-50 border border-sky-200 rounded-2xl p-4">
+            <div class="font-extrabold text-sky-900 text-lg">2. Không làm hộ – cùng làm chung</div>
+            <p class="text-slate-700 text-base mt-1">Thay vì cầm điện thoại bấm nhanh giúp ba mẹ, em hãy chỉ màn hình và cùng đọc to từng bước hướng dẫn.</p>
+          </div>
+          <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-4">
+            <div class="font-extrabold text-emerald-900 text-lg">3. Nhắc người lớn cảnh giác an toàn</div>
+            <p class="text-slate-700 text-base mt-1">Nếu có tin nhắn trúng thưởng, giả danh nhà trường hay đòi chuyển tiền gấp, em nhớ nhắc ba mẹ kiểm tra trên <strong>Lá chắn chống lừa đảo</strong> ngay!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nút kết nối hệ sinh thái -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+      <a href="https://thuytrang2794-syber.github.io/HOC-LIEU-1-PHUT---SANDBOX/" target="_blank" rel="noopener noreferrer"
+        class="text-center bg-blue-700 hover:bg-blue-800 text-white font-extrabold py-3.5 px-5 rounded-2xl text-base shadow transition">
+        🎬 Mở Học liệu 1 phút &amp; Sandbox
+      </a>
+      <a href="https://thuytrang9x27.github.io/GIA-SU-BINH-DAN-SO-AI/" target="_blank" rel="noopener noreferrer"
+        class="text-center bg-red-600 hover:bg-red-700 text-white font-extrabold py-3.5 px-5 rounded-2xl text-base shadow transition">
+        🤖 Hỏi Gia sư Bình dân số AI
+      </a>
+    </div>
+
+    <div class="text-center">
+      <button type="button" onclick="stopSpeak()"
+        class="bg-slate-200 hover:bg-slate-300 text-slate-900 font-bold py-2.5 px-6 rounded-xl text-sm transition">
+        ⏹️ Dừng giọng đọc
+      </button>
+    </div>
+
+    <footer class="text-center text-sm text-slate-600 pt-1">
+      Mô hình <strong>Trạm Bình dân học vụ số 360°</strong> • Chi đoàn Trường Tiểu học Cây Gáo B (Đồng Nai)
+    </footer>
+  </main>
+
+  <script>
+    function switchTab(tab) {
+      stopSpeak();
+      const map = {
+        model: ['sectionModel', 'btnTabModel'],
+        passport: ['sectionPassport', 'btnTabPassport'],
+        guide: ['sectionGuide', 'btnTabGuide']
+      };
+      Object.keys(map).forEach(k => {
+        const sec = document.getElementById(map[k][0]);
+        const btn = document.getElementById(map[k][1]);
+        if (k === tab) {
+          sec.classList.remove('hidden');
+          btn.classList.add('tab-active');
+          btn.classList.remove('text-slate-800');
+        } else {
+          sec.classList.add('hidden');
+          btn.classList.remove('tab-active');
+          btn.classList.add('text-slate-800');
+        }
+      });
+    }
+
+    function updatePassport(checkbox) {
+      const card = checkbox.closest('label');
+      if (checkbox.checked) {
+        card.classList.add('stamp-done');
+      } else {
+        card.classList.remove('stamp-done');
+      }
+      const checks = document.querySelectorAll('#stampList input[type="checkbox"]');
+      let done = 0;
+      checks.forEach(c => { if (c.checked) done++; });
+      const pct = Math.round((done / checks.length) * 100);
+      document.getElementById('progressBar').style.width = pct + '%';
+      document.getElementById('progressText').textContent = `${done} / ${checks.length} chuyên đề`;
+
+      const congratsBox = document.getElementById('congratsBox');
+      if (done === checks.length) {
+        const name = document.getElementById('studentName').value.trim();
+        const cls = document.getElementById('studentClass').value.trim();
+        const who = name ? `Em ${name}${cls ? ' (' + cls + ')' : ''}` : 'Em';
+        document.getElementById('congratsText').textContent =
+          `${who} đã hoàn thành xuất sắc 5/5 chuyên đề cùng ông bà, cha mẹ trên Hộ chiếu Công dân số!`;
+        congratsBox.classList.remove('hidden');
+        speakText(`Chúc mừng ${who} đã hoàn thành xuất sắc cả năm chuyên đề trên Hộ chiếu Công dân số cùng gia đình!`);
+      } else {
+        congratsBox.classList.add('hidden');
+      }
+    }
+
+    function speakText(text) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'vi-VN';
+      utter.rate = 0.92;
+      const voices = window.speechSynthesis.getVoices();
+      const viVoice = voices.find(v => v.lang && v.lang.toLowerCase().includes('vi'));
+      if (viVoice) utter.voice = viVoice;
+      window.speechSynthesis.speak(utter);
+    }
+
+    function stopSpeak() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    }
+
+    function speakSection(type) {
+      if (type === 'model') {
+        speakText('Mô hình hạt nhân Thầy cô áo xanh, Đại sứ số nhí, Gia đình số gồm ba mắt xích: Một, thầy cô áo xanh của Chi đoàn Trường Tiểu học Cây Gáo B hướng dẫn kỹ năng số cho học sinh trên lớp. Hai, mỗi học sinh là một Đại sứ số nhí về nhà kèm cặp ông bà, cha mẹ. Ba, gia đình số hoàn thành các chuyên đề trên Hộ chiếu Công dân số.');
+      } else if (type === 'passport') {
+        speakText('Hộ chiếu Công dân số gia đình gồm năm chuyên đề: Một, cài đặt và sử dụng VNeID. Hai, đóng học phí và chuyển khoản an toàn. Ba, nhận diện và né bẫy lừa đảo. Bốn, điện thoại dễ dùng cho ông bà. Năm, nộp dịch vụ công và đặt lịch khám bệnh.');
+      } else {
+        speakText('Ba bí kíp vàng cho Đại sứ số nhí: Một, nói chậm và chỉ từng nút bấm. Hai, không làm hộ mà cùng ông bà, ba mẹ thực hành chung. Ba, luôn nhắc người lớn cảnh giác với tin nhắn lạ và đường link lừa đảo.');
+      }
+    }
+  </script>
+</body>
+</html>
